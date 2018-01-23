@@ -1,4 +1,4 @@
-### Special Topics in Audio Engineering: Multichannel Media Installation and Performance
+**Special Topics in Audio Engineering: Multichannel Media Installation and Performance**
 
 **MPATE-GE 2633**
 
